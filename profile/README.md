@@ -3,7 +3,7 @@
 <!-- Ganti URL di bawah ini sesuai nama file banner yang diunggah ke folder profile/ repositori .github -->
 <img src="YAMUT Banner.webp" alt="Banner Yayasan Madarisul Ulum Tafsiriyyah" width="100%" />
 
-### 👉 [**KLIK DI SINI UNTUK MEMBUKA PORTAL UNDANGAN IMTIHAN & PENTAS SENI 2026/2027**](https://github.io) 👈
+### 👉 [**KLIK DI SINI UNTUK MEMBUKA PORTAL UNDANGAN IMTIHAN & PENTAS SENI 2026/2027**](https://github.com/Yayasan-Madarisul-Ulum-Tafsiriyyah/Imtihan-2026-2027) 👈
 
 </div>
 
